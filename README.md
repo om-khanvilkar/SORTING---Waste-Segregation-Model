@@ -1,0 +1,1 @@
+# SORTING---Waste-Segregation-Model
